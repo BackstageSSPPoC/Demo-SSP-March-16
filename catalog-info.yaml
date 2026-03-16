@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Demo-SSP-March-16
+  description: Node app that displays time - named Demo-SSP-March-16
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/Demo-SSP-March-16
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/Demo-SSP-March-16/main
+    argocd/app-name: demo-ssp-march-16
+    backstage.io/kubernetes-id: Demo-SSP-March-16
+    backstage.io/kubernetes-namespace: default
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
